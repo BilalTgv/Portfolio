@@ -43,7 +43,7 @@ export const translations = {
         'PixelWatcher':
           'A program that lets you watches pixels, that trigger hotkeys when the pixel changes color.',
         'compareitWIP':
-          'A Work-In-Progeress Project of a small program that lets you select 2 folders to compare or sync them.',
+          'A Work-In-Progress Project of a small program that lets you select 2 folders to compare or sync them.',
       },
     },
     skills: {
