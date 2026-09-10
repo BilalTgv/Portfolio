@@ -15,7 +15,7 @@ export const projects = [
   },
   {
     name: 'compareitWIP',
-    desc: 'A Work-In-Progeress Project of a small program that lets you select 2 folders to compare or sync them.',
+    desc: 'A Work-In-Progress Project of a small program that lets you select 2 folders to compare or sync them.',
     stack: ['C#'],
     lang: 'C#',
     year: '2025',
