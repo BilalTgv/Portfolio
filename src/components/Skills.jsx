@@ -6,7 +6,7 @@ const GROUPS = [
   { key: 'languages', items: ['C#', 'C++', 'Python', 'PHP', 'JavaScript'] },
   { key: 'frontend', items: ['React', 'Vite', 'CSS'] },
   { key: 'backend', items: ['Node.js', 'FastAPI', 'MSSQL', 'Redis'] },
-  { key: 'tools', items: ['Git', 'Docker', 'Linux', 'Blender'] },
+  { key: 'tools', items: ['Git', 'Docker', 'Linux', 'Blender', 'Godot'] },
 ]
 
 export default function Skills() {
