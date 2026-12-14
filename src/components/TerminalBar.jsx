@@ -128,9 +128,6 @@ export default function TerminalBar({ user = 'guest', host = 'portfolio' }) {
   return (
     <div className="term-bar" id="top">
       <div className="term-bar__chrome">
-        <span className="term-dot" style={{ background: '#ff5f56' }} />
-        <span className="term-dot" style={{ background: '#a87700' }} />
-        <span className="term-dot" style={{ background: '#7bc47f' }} />
         <span className="term-bar__path">
           {user}@{host}: ~
         </span>

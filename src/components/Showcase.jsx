@@ -1,5 +1,19 @@
 import { useEffect, useRef, useState } from 'react'
 import { useLanguage } from '../i18n/LanguageContext'
+import volumeIcon from '../assets/icons/volume.png'
+import muteIcon from '../assets/icons/mute.png'
+import maximizeIcon from '../assets/icons/maximize.png'
+import minimizeIcon from '../assets/icons/minimize.png'
+
+function Icon({ src }) {
+  return (
+    <span
+      className="crt__icon"
+      aria-hidden="true"
+      style={{ WebkitMaskImage: `url(${src})`, maskImage: `url(${src})` }}
+    />
+  )
+}
 
 const SRC = `${import.meta.env.BASE_URL}media/showcase.mp4`
 const POSTER = `${import.meta.env.BASE_URL}media/showcase-poster.jpg`
@@ -104,9 +118,6 @@ export default function Showcase() {
           onContextMenu={(e) => e.preventDefault()}
         >
           <div className="crt__bar">
-            <span className="crt__dots" aria-hidden="true">
-              <i /><i /><i />
-            </span>
             <span className="crt__path">~/media/showcase.mp4</span>
             <span className={`crt__status${playing ? ' crt__status--on' : ''}`}>
               {playing ? '● PLAY' : '■ STOP'}
@@ -180,7 +191,7 @@ export default function Showcase() {
               onClick={toggleMute}
               aria-label={muted ? t('showcase.unmute') : t('showcase.mute')}
             >
-              [{muted ? t('showcase.unmute') : t('showcase.mute')}]
+              <Icon src={muted ? muteIcon : volumeIcon} />
             </button>
             <button
               type="button"
@@ -188,7 +199,7 @@ export default function Showcase() {
               onClick={toggleFullscreen}
               aria-label={t('showcase.fullscreen')}
             >
-              [{fullscreen ? '⤡' : '⤢'}]
+              <Icon src={fullscreen ? minimizeIcon : maximizeIcon} />
             </button>
           </div>
         </div>
