@@ -62,19 +62,6 @@ export default function Projects() {
           ))}
         </div>
 
-        <div className="proj-video">
-          <p className="proj-video__title">{t('projects.showcaseTitle')}</p>
-          <video
-            className="proj-video__player"
-            src={`${import.meta.env.BASE_URL}media/showcase.mp4`}
-            poster={`${import.meta.env.BASE_URL}media/showcase-poster.jpg`}
-            controls
-            preload="metadata"
-            playsInline
-          />
-          <p className="proj-video__desc">{t('projects.showcaseDesc')}</p>
-        </div>
-
         <p className="proj-more dim">
           {t('projects.moreAt')}{' '}
           <a href="https://github.com/BilalTgv" target="_blank" rel="noreferrer">

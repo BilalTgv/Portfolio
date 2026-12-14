@@ -38,9 +38,6 @@ export const translations = {
       command: 'ls -la projects/',
       moreAt: 'more at',
       live: 'live ↗',
-      showcaseTitle: './showcase.mp4',
-      showcaseDesc:
-        'This is my contribution to the school project for the VR environment. All models were built and animated entirely by hand, without any AI.',
       items: {
 
         'PixelWatcher':
@@ -48,6 +45,15 @@ export const translations = {
         'compareitWIP':
           'A Work-In-Progress Project of a small program that lets you select 2 folders to compare or sync them.',
       },
+    },
+    showcase: {
+      command: './showcase.mp4',
+      desc: 'This is my contribution to the school project for the VR environment. All models were built and animated entirely by hand, without any AI.',
+      play: 'play',
+      pause: 'pause',
+      mute: 'mute',
+      unmute: 'unmute',
+      fullscreen: 'fullscreen',
     },
     skills: {
       command: 'cat skills.json',
@@ -104,15 +110,21 @@ export const translations = {
       command: 'ls -la projects/',
       moreAt: 'mehr auf',
       live: 'live ↗',
-      showcaseTitle: './showcase.mp4',
-      showcaseDesc:
-        'Hier sehen Sie meinen Beitrag zum Schulprojekt für die VR-Umgebung. Alle Modelle wurden zu 100 % eigenhändig erstellt und animiert, ganz ohne KI.',
       items: {
         'PixelWatcher':
           'Ein Tool, das bestimmte Pixel auf dem Bildschirm überwacht und Hotkeys auslöst, sobald sich deren Farbe ändert.',
         'compareitWIP':
           'Ein Work-in-Progress-Projekt eines kleinen Programms, mit dem man zwei Ordner zum Vergleichen oder Synchronisieren auswählen kann.',
       },
+    },
+    showcase: {
+      command: './showcase.mp4',
+      desc: 'Hier sehen Sie meinen Beitrag zum Schulprojekt für die VR-Umgebung. Alle Modelle wurden zu 100 % eigenhändig erstellt und animiert, ganz ohne KI.',
+      play: 'abspielen',
+      pause: 'pause',
+      mute: 'stumm',
+      unmute: 'ton an',
+      fullscreen: 'vollbild',
     },
     skills: {
       command: 'cat skills.json',
