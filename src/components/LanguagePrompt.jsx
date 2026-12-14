@@ -37,9 +37,6 @@ export default function LanguagePrompt() {
           className="term-bar__chrome lp-reveal"
           style={{ animationDelay: `${DELAY.chrome}ms` }}
         >
-          <span className="term-dot" style={{ background: '#ff5f56' }} />
-          <span className="term-dot" style={{ background: '#a87700' }} />
-          <span className="term-dot" style={{ background: '#7bc47f' }} />
           <span className="term-bar__path">guest@portfolio: ~</span>
         </div>
 
