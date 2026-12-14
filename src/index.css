@@ -627,6 +627,34 @@ section {
   border-color: var(--ok);
 }
 
+.proj-video {
+  margin-top: var(--space-2);
+  padding-bottom: var(--space-2);
+  border-bottom: 1px solid var(--border);
+}
+
+.proj-video__title {
+  font-family: var(--font-display);
+  color: var(--phosphor);
+  font-weight: 600;
+  margin-bottom: 0.6rem;
+}
+
+.proj-video__player {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1728 / 1080;
+  background: #000;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+}
+
+.proj-video__desc {
+  margin-top: 0.6rem;
+  color: var(--white);
+  max-width: 60ch;
+}
+
 .proj-more {
   margin-top: var(--space-2);
   font-family: var(--font-display);

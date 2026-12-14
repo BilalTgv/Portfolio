@@ -38,6 +38,9 @@ export const translations = {
       command: 'ls -la projects/',
       moreAt: 'more at',
       live: 'live ↗',
+      showcaseTitle: './showcase.mp4',
+      showcaseDesc:
+        'This is my contribution to the school project for the VR environment. All models were built and animated entirely by hand, without any AI.',
       items: {
 
         'PixelWatcher':
@@ -101,6 +104,9 @@ export const translations = {
       command: 'ls -la projects/',
       moreAt: 'mehr auf',
       live: 'live ↗',
+      showcaseTitle: './showcase.mp4',
+      showcaseDesc:
+        'Hier sehen Sie meinen Beitrag zum Schulprojekt für die VR-Umgebung. Alle Modelle wurden zu 100 % eigenhändig erstellt und animiert, ganz ohne KI.',
       items: {
         'PixelWatcher':
           'Ein Tool, das bestimmte Pixel auf dem Bildschirm überwacht und Hotkeys auslöst, sobald sich deren Farbe ändert.',
