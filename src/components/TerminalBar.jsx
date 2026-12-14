@@ -6,6 +6,8 @@ import { useLanguage } from '../i18n/LanguageContext'
 const SECTION_HEADINGS = {
   about: 'about-heading',
   projects: 'projects-heading',
+  showcase: 'showcase-heading',
+  './showcase.mp4': 'showcase-heading',
   skills: 'skills-heading',
   contact: 'contact-heading',
 }
@@ -15,6 +17,7 @@ const COMMANDS = [
   'start',
   'about',
   'projects',
+  'showcase',
   'skills',
   'contact',
   'help',
@@ -168,7 +171,7 @@ export default function TerminalBar({ user = 'guest', host = 'portfolio' }) {
       {log && <div className="term-bar__log">{log}</div>}
 
       <nav className="term-bar__nav">
-        {['start', 'about', 'projects', 'skills', 'contact'].map((r) => (
+        {['start', 'about', 'projects', 'showcase', 'skills', 'contact'].map((r) => (
           <button
             key={r}
             className="term-bar__navlink"

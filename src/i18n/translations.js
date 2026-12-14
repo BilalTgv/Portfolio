@@ -10,7 +10,7 @@ export const translations = {
     },
     terminalBar: {
       placeholder: "type a command — try 'help'",
-      help: "commands: start · about · projects · skills · contact · lang · clear",
+      help: "commands: start · about · projects · showcase · skills · contact · lang · clear",
       notFound: (cmd) => `command not found: ${cmd}  (try "help")`,
       langUsage: 'usage: lang [en|de]',
       langSet: (l) => `language set to ${l === 'de' ? 'Deutsch' : 'English'}`,
@@ -82,7 +82,7 @@ export const translations = {
     },
     terminalBar: {
       placeholder: "Befehl eingeben — versuch's mit 'help'",
-      help: 'Befehle: start · about · projects · skills · contact · lang · clear',
+      help: 'Befehle: start · about · projects · showcase · skills · contact · lang · clear',
       notFound: (cmd) => `Befehl nicht gefunden: ${cmd}  (versuch "help")`,
       langUsage: 'Verwendung: lang [en|de]',
       langSet: (l) => `Sprache auf ${l === 'de' ? 'Deutsch' : 'Englisch'} gesetzt`,
